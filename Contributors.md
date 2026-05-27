@@ -1314,6 +1314,17 @@ Zarasalim
 -[LucasNunespy](https://github.com/LucasNunespy)
 -Pooja
 -[Saravanakumar G](https://github.com/Saravanakumar2602)
+-[Zhai-Mu](https://github.com/Zhai-Mu) - 大学学生，
+男，
+主修计算机科学与技术。
+熟悉Python编程语言，
+c语言，
+c++语言
+正在学习Git和开源协作。
+这是我在开源社区的第一次贡献，
+希望未来能参与更多有趣的项目。
+目前对Web开发和数据分析比较感兴趣，
+欢迎交流！
 -[kanika](https://github.com/kanika021105)
 - [用户039186](https://github.com/A1A1A1-1)
 - [Naman Agrawal](https://github.com/namaninfinite)
